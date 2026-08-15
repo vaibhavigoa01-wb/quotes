@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Random Quote Generator</title>
+
+    <link rel="stylesheet" href="./quote.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="logo">
+            ✦ QUOTEVERSE
+        </div>
+
+        <p>
+            Find inspiration. Share wisdom. Make your day better.
+        </p>
+
+    </header>
+
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="container">
+
+
+        <!-- ================= TITLE ================= -->
+
+        <section class="intro">
+
+            <span class="badge">
+                ✨ DAILY INSPIRATION
+            </span>
+
+            <h1>
+                Random Quote
+                <span>Generator</span>
+            </h1>
+
+            <p>
+                Choose a category or search for a quote
+                that matches your mood.
+            </p>
+
+        </section>
+
+
+
+        <!-- ================= FILTER AREA ================= -->
+
+        <section class="controls">
+
+
+            <!-- CATEGORY -->
+
+            <div class="category-section">
+
+                <label for="category">
+                    Category
+                </label>
+
+                <select id="category">
+
+                    <option value="All">
+                        All Categories
+                    </option>
+
+                    <option value="Motivation">
+                        Motivation
+                    </option>
+
+                    <option value="Technology">
+                        Technology
+                    </option>
+
+                    <option value="Success">
+                        Success
+                    </option>
+
+                    <option value="Humor">
+                        Humor
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            <!-- SEARCH -->
+
+            <div class="search-section">
+
+                <label for="searchInput">
+                    Search Quotes
+                </label>
+
+                <div class="search-box">
+
+                    <span>🔎</span>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search by keyword..."
+                    >
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- ================= QUOTE CARD ================= -->
+
+        <section class="quote-card">
+
+
+            <div class="quote-symbol">
+                “
+            </div>
+
+
+            <div
+                class="category-label"
+                id="quoteCategory"
+            >
+                Motivation
+            </div>
+
+
+            <p
+                class="quote-text"
+                id="quoteText"
+            >
+                Believe you can and you're halfway there.
+            </p>
+
+
+            <div class="divider"></div>
+
+
+            <p
+                class="author"
+                id="quoteAuthor"
+            >
+                — Theodore Roosevelt
+            </p>
+
+
+            <!-- ================= BUTTONS ================= -->
+
+            <div class="buttons">
+
+                <button
+                    class="new-quote-btn"
+                    id="newQuoteBtn"
+                >
+                    🎲 New Quote
+                </button>
+
+
+                <button
+                    class="copy-btn"
+                    id="copyBtn"
+                >
+                    📋 Copy Quote
+                </button>
+
+            </div>
+
+
+            <!-- COPY MESSAGE -->
+
+            <div
+                class="copy-message"
+                id="copyMessage"
+            >
+                ✓ Quote copied successfully!
+            </div>
+
+
+        </section>
+
+
+        <!-- ================= RESULT COUNT ================= -->
+
+        <p
+            class="result-count"
+            id="resultCount"
+        >
+            Showing all quotes
+        </p>
+
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            Made with ♡ using HTML, CSS & Vanilla JavaScript
+        </p>
+
+    </footer>
+
+
+
+    <script src="./quote.js"></script>
+
+</body>
+
+</html>
